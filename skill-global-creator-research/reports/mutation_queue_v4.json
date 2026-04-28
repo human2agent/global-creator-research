@@ -1,0 +1,72 @@
+[
+  {
+    "rel": "douyin/skill_papi_jiang/SKILL.md",
+    "lang": "zh",
+    "fitness": 98,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "douyin/skill_tebiewulala/SKILL.md",
+    "lang": "zh",
+    "fitness": 98,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "youtube/skill_ali_abdaal/SKILL_EN.md",
+    "lang": "EN",
+    "fitness": 96,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "youtube/skill_emma_chamberlain/SKILL_EN.md",
+    "lang": "EN",
+    "fitness": 96,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "india_moj/skill_faisal_shaikh/SKILL_EN.md",
+    "lang": "EN",
+    "fitness": 96,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "audio_platform/skill_ye_wen/SKILL.md",
+    "lang": "zh",
+    "fitness": 94,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "douyin/skill_li_yongle_laoshi/SKILL.md",
+    "lang": "zh",
+    "fitness": 94,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "tiktok/skill_zach_king/SKILL.md",
+    "lang": "zh",
+    "fitness": 94,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "tiktok/skill_khaby_lame/SKILL.md",
+    "lang": "zh",
+    "fitness": 94,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  },
+  {
+    "rel": "xiaohongshu/skill_alex_dashu/SKILL.md",
+    "lang": "zh",
+    "fitness": 94,
+    "status": "Thriving",
+    "reason": "auto-selected"
+  }
+]
